@@ -2,7 +2,7 @@ import pandas as pd
 import numpy as np
 
 np.random.seed(42)
-
+#modification test de screener.py pour github sur branch sql
 #modification test de screener.py pour github
 actions = ["AAPL", "GOOG", "MSFT", "TSLA", "AMZN", 
            "JPM", "GS", "BNP", "SG", "AXA"]
